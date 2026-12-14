@@ -1,0 +1,10 @@
+streamlit>=1.54
+streamlit-aggrid>=1.2.1,<2
+pandas
+python-dotenv
+PyPDF2
+selenium
+webdriver-manager
+jsonschema
+msal>=1.31,<2
+requests

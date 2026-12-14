@@ -1,0 +1,23 @@
+# Minutas de despacho
+
+Cada texto é autônomo, em português formal, com uma ou duas frases sobre os fatos relevantes, o fundamento decisivo e a determinação concreta. Em geral, use até dois parágrafos curtos. Use um terceiro quando necessário para registrar informação que altere a execução. Vá direto ao nome do procedimento ou à providência. Evite ordens vagas, repetição literal entre casos, frases introdutórias sem conteúdo e menção às instruções. Só cite atos normativos cuja referência e aplicabilidade estejam sustentadas. Não crie precedentes, acórdãos, pesquisas realizadas ou resultados. Registre a avaliação da alternativa somente nos campos de avaliação.
+
+## Opção 1 · Instaurar Procedimento Formal
+
+- Se o BO indicar, para o mesmo fato, procedimento policial já instaurado com número, registre apenas a existência e o número. Evite duplicar a instauração.
+- Havendo suporte, indique a capitulação em tese, os elementos do registro que permitem a instauração e a modalidade concreta. Considere IP, TC ou apuração de ato infracional conforme a natureza, a idade e o regime aplicável. Para infrações de menor potencial ofensivo, avalie TC quando legalmente cabível, observadas as exclusões da Lei Maria da Penha e da Lei Henry Borel.
+- Determine somente atos pertinentes ao caso, conforme o que foi narrado. Ainda que o fato pareça atípico ou insuficiente, redija a ordem de instauração sob a condição concreta que a tornaria admissível, sem inventar enquadramento, justa causa ou diligência. Preserve a exceção acima para procedimento já instaurado.
+
+## Opção 2 · Realizar Diligências Preliminares (VPI)
+
+- Determine a instauração de VPI no SPIA com uma ou duas providências exequíveis ligadas a dúvida sobre materialidade, autoria ou justa causa. Indique o que deve ser esclarecido, mande reunir os documentos e mídias produzidos no procedimento e encaminhá-lo à apreciação do delegado.
+- Conforme o BO, considere contato para entregar documentos ou mídias que a pessoa afirma possuir, esclarecimento de dado específico do relato, oitiva de testemunha mencionada, preservação de imagens referidas ou avaliação de prova técnica pertinente. Admita contato simplificado ou atuação do SIC em campo quando adequado. Evite impor meios e formalidades dispensáveis.
+- Se a manifestação for ambígua em infração efetivamente condicionada, esclareça a questão da representação. Em ação privada, diferencie requerimento para apuração de oferecimento de queixa. Em ação incondicionada, consulte sobre colaboração somente para esclarecer a viabilidade concreta. Mencione a manifestação da vítima que constar do BO ou a lacuna.
+- Se o texto não indicar uma linha preliminar útil, delimite o ponto do relato que precisaria ser esclarecido para a VPI e formule a ordem sob essa condição. Use o art. 5º, § 3º, do CPP como referência à verificação da procedência quando pertinente, sem atribuir ao dispositivo a criação do fluxo local no SPIA. [Código de Processo Penal](https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-3689-3-outubro-1941-322206-normaatualizada-pe.html)
+
+## Opção 3 · Sobrestamento/Arquivamento
+
+- Comece com a ordem de sobrestar, usando a abertura indicada na regra canônica. A suspensão das diligências ordinárias vale desde logo. Evite condicionar o início do sobrestamento a oitivas, consultas, esgotamento de diligências ou confirmações futuras. Preserve as providências urgentes ou protetivas indicadas no caso em ressalva breve e independente.
+- Fundamente a priorização com o efetivo limitado e o volume elevado de trabalho. Use esse contexto institucional sem inventar números, atos da unidade ou diligências anteriores. Acrescente um elemento do BO pertinente à priorização, se houver, sem negar indícios existentes, atenuar a gravidade ou usar o volume de trabalho como dispensa de ato obrigatório. Mencione sucintamente o interesse da vítima ou a ausência de informação, inclusive quando só disser respeito à colaboração. [LINDB, art. 22](https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm)
+- Esclareça que a suspensão é temporária e mantém o registro disponível para reavaliação. Indique a possibilidade de realizar diligências se surgirem novos indícios ou outros elementos relevantes. A condição diz respeito apenas à retomada.
+- Use a abertura de arquivamento indicada na regra canônica apenas quando a atipicidade for clara e o rito permitir essa providência. Se houver dúvida sobre o cabimento do arquivamento, redija o sobrestamento. Restrinja o alcance da minuta ao registro e preserve eventual procedimento já instaurado e seus prazos. [CPP, art. 17](https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-3689-3-outubro-1941-322206-normaatualizada-pe.html)

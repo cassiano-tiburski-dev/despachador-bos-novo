@@ -1,0 +1,13 @@
+.env
+config_login.local.*
+.venv/
+__pycache__/
+*.db
+*.db-*
+pdf_bos/
+.chrome-sisp/
+
+.env.*
+!.env.example
+bos_unidades/
+desktop.ini

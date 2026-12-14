@@ -1,0 +1,31 @@
+# Enquadramentos e situações recorrentes
+
+## Regime da ação penal
+
+- Identifique o tipo em tese, a data do fato e a regra aplicável. A Lei nº 15.397/2026 revogou a exigência geral de representação no estelionato a partir da publicação em 04/05/2026. Para fatos anteriores, confira a regra intertemporal e as exceções da redação anterior, inclusive quanto à vítima idosa. Se a data ou o enquadramento estiver incerto, registre a pendência. [Lei nº 15.397/2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15397.htm)
+- Distinga ameaça comum da ameaça contra mulher por razões da condição do sexo feminino, conforme o art. 147, §§ 1º e 2º, do CP. A violência psicológica contra a mulher do art. 147-B segue a ação pública incondicionada. Na perseguição do art. 147-A, o § 3º exige representação em regra, inclusive em contexto de gênero. Analise separadamente eventuais delitos conexos. Na injúria racial do art. 2º-A da Lei nº 7.716/1989, considere o regime de ação pública incondicionada. [Código Penal](https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm) · [Lei nº 14.994/2024](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14994.htm) · [Lei nº 7.716/1989](https://www.planalto.gov.br/ccivil_03/leis/l7716compilado.htm)
+- Quando o exercício de queixa ou representação for exigível e a orientação sobre prazo for pertinente, use como regra geral seis meses a partir do conhecimento da autoria, conforme art. 103 do CP e art. 38 do CPP. A Lei nº 15.438/2026, publicada em 19/06/2026, prevê 12 meses em violência doméstica e familiar contra a mulher para as hipóteses sujeitas a queixa ou representação. Verifique as datas, a incidência no tempo e eventuais regras especiais antes de fixar prazo no caso concreto. [CPP](https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-3689-3-outubro-1941-322206-normaatualizada-pe.html) · [Lei nº 15.438/2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15438.htm)
+- Para ação privada, se pertinente, oriente sobre requerimento de apuração por pessoa legitimada, indicação das provas disponíveis e orientação jurídica para oferecimento de queixa-crime. Requerimento de inquérito e queixa-crime são atos distintos. Verifique o regime do tipo concreto antes de generalizar para crimes contra a honra ou dano. Considere uma representação inequívoca documentada antes de propor ratificação. [CPP, arts. 5º, 30, 38, 39 e 44](https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-3689-3-outubro-1941-322206-normaatualizada-pe.html)
+
+## Medidas protetivas e registros vinculados
+
+- Distinga orientação para comparecimento à delegacia, intenção da vítima, requerimento formal e encaminhamento ao Judiciário. Em BO da PM, a mera indicação de que a vítima deseja MPU ou recebeu orientação para solicitá-la deixa o requerimento como Não informado, salvo negativa expressa ou outra documentação. Identificado Termo de Medida Protetiva no BO da PC, aplique a convenção operacional do prompt de maio, que indica requerimento encaminhado ao Judiciário. Se houver informação expressa incompatível, registre a divergência e a necessidade de conferência.
+- Se o requerimento constar e estiver pendente de remessa, indique encaminhamento com síntese ao Judiciário. Diferencie encaminhar de decidir o pedido. Avalie risco atual e medidas de proteção conforme narrados. Desinteresse na apuração penal, por si, não resolve a questão protetiva. [Lei Maria da Penha](https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11340.htm)
+- Referência a outro BO, com frequência o registro da PM, não implica por si só determinar sua juntada. Examine seu valor adicional e, em episódios possivelmente ligados, explique a conexão objetiva antes de propor análise conjunta.
+
+## Aplicação aos casos do prompt de maio
+
+Use as situações como referências de triagem. Vincule cada medida concreta ao que o BO efetivamente permite verificar.
+
+| Situação | Elementos que mudam a análise |
+|---|---|
+| Furto sem autoria ou trilha | Diferencie ausência de informação e busca efetivamente infrutífera. Se houver referência a vigilância, identifique o que pode ser preservado. Se houver testemunha identificada, objetive a oitiva. |
+| Celular, Smart TV ou outros bens | IMEI, bloqueio, conta, vestígio digital e objetos apreendidos podem justificar verificação delimitada ao fato. Preserve a custódia e confira a necessidade de perícia quando pertinente. |
+| Furto ou recuperação de veículo | Na ausência de novas linhas após providências documentadas, situe o que já foi feito. Se recuperado, avalie restituição, situação da restrição e perícia de vestígios ou sinais identificadores conforme o relato. |
+| Furtos e roubos possivelmente relacionados | Correlacione apenas com base em semelhanças concretas de tempo, local ou modo de execução. |
+| Estelionato eletrônico, Pix, falso parente ou falso sequestro | Avalie se documentos, comprovantes, conta vinculada, mensagens, pessoa identificada ou outros dados dão pista verificável. Não atribua autenticidade presumida a capturas de tela. A falta de prejuízo, por si só, não define se houve tentativa ou atipicidade. |
+| Extorsão ou fraude | Diferencie grave ameaça de ardil conforme o relato. Em desacordo comercial, confira se há elementos de dolo antecedente ou se o conflito está restrito à esfera civil. |
+| Violência doméstica e lesões | Examine reiteração, proteção, risco, eventual flagrante e documentação médica ou exame quando houver suporte. Separe o regime de ação penal de cada conduta e a colaboração prática da vítima. |
+| Guarda, convivência e dano patrimonial | Distinga disputa cível de conduta penal efetivamente descrita. Para crime de dano, examine dolo. Acidente com dano material isolado pode ter solução cível ou securitária. |
+| Trânsito | Nos arts. 305 e 310 do CTB, examine a conduta descrita em concreto, inclusive contexto da evasão ou da entrega da direção. Verifique lesões, embriaguez ou outros elementos quando mencionados. |
+| Drogas | Examine contexto de uso pessoal, vínculo de posse, resultado de exame e existência de apreensão. Em destinação, destruição ou custódia, indique conferência da norma interna aplicável. |

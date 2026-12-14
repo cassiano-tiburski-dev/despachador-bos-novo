@@ -1,0 +1,217 @@
+{
+  "type": "object",
+  "properties": {
+    "resumo": {
+      "type": "string"
+    },
+    "municipio": {
+      "type": "string"
+    },
+    "unidade": {
+      "type": "string"
+    },
+    "registro_relacionado": {
+      "type": "string"
+    },
+    "procedimento_policial_relacionado": {
+      "type": "string"
+    },
+    "municipio_fato": {
+      "type": "string"
+    },
+    "local_exato_fato": {
+      "type": "string"
+    },
+    "data_hora_fato": {
+      "type": "string"
+    },
+    "vitimas": {
+      "type": "string"
+    },
+    "testemunhas": {
+      "type": "string"
+    },
+    "suspeitos": {
+      "type": "string"
+    },
+    "outros_envolvidos": {
+      "type": "string"
+    },
+    "violencia_domestica": {
+      "type": "string"
+    },
+    "envolve_vulneravel": {
+      "type": "string"
+    },
+    "houve_requerimento_mpu": {
+      "type": "string"
+    },
+    "capitulacao_juridica_inicial": {
+      "type": "string"
+    },
+    "desejo_representar": {
+      "type": "string"
+    },
+    "descricao_sucinta_fatos": {
+      "type": "string"
+    },
+    "possivel_motivacao": {
+      "type": "string"
+    },
+    "meio_execucao": {
+      "type": "string"
+    },
+    "possiveis_indicios_provas": {
+      "type": "string"
+    },
+    "objetos_relacionados": {
+      "type": "string"
+    },
+    "confianca_local_exato": {
+      "type": "string"
+    },
+    "confianca_janela_temporal": {
+      "type": "string"
+    },
+    "confianca_autoria_suspeito": {
+      "type": "string"
+    },
+    "confianca_meio_execucao": {
+      "type": "string"
+    },
+    "confianca_indicios_provas": {
+      "type": "string"
+    },
+    "confianca_objetos_relacionados": {
+      "type": "string"
+    },
+    "confianca_capitulacao_juridica_inicial": {
+      "type": "string"
+    },
+    "score_gravidade": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1000
+    },
+    "score_viabilidade": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1000
+    },
+    "score_urgencia": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1000
+    },
+    "score_risco_reiteracao": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1000
+    },
+    "score_vulnerabilidade": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1000
+    },
+    "score_repercussao": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1000
+    },
+    "despacho_1": {
+      "type": "string",
+      "minLength": 1
+    },
+    "despacho_2": {
+      "type": "string",
+      "minLength": 1
+    },
+    "despacho_3": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Minuta de sobrestamento ou arquivamento, conforme as regras da versão publicada."
+    },
+    "tipo_despacho_1": {
+      "type": "string",
+      "enum": [
+        "Instaurar Procedimento Formal"
+      ]
+    },
+    "tipo_despacho_2": {
+      "type": "string",
+      "enum": [
+        "Realizar Diligências Preliminares (VPI)"
+      ]
+    },
+    "tipo_despacho_3": {
+      "type": "string",
+      "enum": [
+        "Sobrestamento/Arquivamento"
+      ]
+    },
+    "avaliacao_minuta_1": {
+      "type": "string",
+      "enum": ["sugerida", "cabivel", "inadequada"]
+    },
+    "avaliacao_minuta_2": {
+      "type": "string",
+      "enum": ["sugerida", "cabivel", "inadequada"]
+    },
+    "avaliacao_minuta_3": {
+      "type": "string",
+      "enum": ["sugerida", "cabivel", "inadequada"]
+    },
+    "fundamentacao_triagem": {
+      "type": "string",
+      "description": "Justifique brevemente as seis notas e indique passagens curtas do BO que sustentem os pontos de maior impacto."
+    }
+  },
+  "required": [
+    "resumo",
+    "municipio",
+    "unidade",
+    "registro_relacionado",
+    "procedimento_policial_relacionado",
+    "municipio_fato",
+    "local_exato_fato",
+    "data_hora_fato",
+    "vitimas",
+    "testemunhas",
+    "suspeitos",
+    "outros_envolvidos",
+    "violencia_domestica",
+    "envolve_vulneravel",
+    "houve_requerimento_mpu",
+    "capitulacao_juridica_inicial",
+    "desejo_representar",
+    "descricao_sucinta_fatos",
+    "possivel_motivacao",
+    "meio_execucao",
+    "possiveis_indicios_provas",
+    "objetos_relacionados",
+    "confianca_local_exato",
+    "confianca_janela_temporal",
+    "confianca_autoria_suspeito",
+    "confianca_meio_execucao",
+    "confianca_indicios_provas",
+    "confianca_objetos_relacionados",
+    "confianca_capitulacao_juridica_inicial",
+    "score_gravidade",
+    "score_viabilidade",
+    "score_urgencia",
+    "score_risco_reiteracao",
+    "score_vulnerabilidade",
+    "score_repercussao",
+    "despacho_1",
+    "despacho_2",
+    "despacho_3",
+    "tipo_despacho_1",
+    "tipo_despacho_2",
+    "tipo_despacho_3",
+    "avaliacao_minuta_1",
+    "avaliacao_minuta_2",
+    "avaliacao_minuta_3",
+    "fundamentacao_triagem"
+  ],
+  "additionalProperties": false
+}
